@@ -1,10 +1,10 @@
 {
  "product": "sales",
- "version": "13.8",
- "key": "UPD-13.8-62QG-V4BL",
- "file": "UPD-13.8-62QG-V4BL.inu",
+ "version": "13.9",
+ "key": "UPD-13.9-9CZB-S7ZR",
+ "file": "UPD-13.9-9CZB-S7ZR.inu",
  "notes": "",
- "size": 1599420,
- "sha256": "f6a06af02b6f6d220889fb5594fe31f8b0ddd2cb0047ae4b81ce59f547df1782",
- "date": "2026-11-26 15:26:47"
+ "size": 1699968,
+ "sha256": "40b2197f317ea48bfb49e0f04cfd42944a2ca4f745a63609af850b059d4e789a",
+ "date": "2026-11-29 11:36:54"
 }
